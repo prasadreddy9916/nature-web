@@ -48,6 +48,42 @@ opacity: 0.9;
 
 }
 
+#about-card{
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  color: green;
+  text-align: center;
+}
+
+.card p {
+  color: gray;
+}
+
+ .card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card ul li {
+  background: lightgreen;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+}
 
 
 </style>
@@ -81,8 +117,38 @@ opacity: 0.9;
 </section>
 
 
+<div id="about-card">
 
+<div class="card">
+    <h2> Locations</h2>
+    <p>
+      We proudly serve cities like Hyderabad, Bangalore, Chennai, Mumbai, and Delhi.
+      Our goal is to bring nature closer to every home with reliable delivery.
+    </p>
+    <ul>
+      <li>Hyderabad</li>
+      <li>Bangalore</li>
+      <li>Chennai</li>
+      <li>Mumbai</li>
+      <li>Delhi</li>
+    </ul>
+  </div>
 
+  <div class="card">
+    <h2> Quality</h2>
+    <p>
+      Our products are fresh, eco-friendly, and sustainably sourced to ensure the best quality.
+    </p>
+    <ul>
+      <li>Fresh & Organic</li>
+      <li>Eco-Friendly</li>
+      <li>Sustainably Sourced</li>
+      <li>High Quality</li>
+      <li>Trusted Products</li>
+    </ul>
+  </div>
+
+</div>
 
 
 
