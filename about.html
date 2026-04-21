@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Page</title>
+
+<style>
+
+.banner-text{
+
+
+height: 100vh;
+background-image: url('images/n2.png');
+display: flex;
+justify-content: center;
+align-items: center;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+background-clip: border-box;
+background-attachment:fixed;
+opacity: 0.9;
+
+
+
+
+}
+
+.banner-text .banner-write{
+
+    justify-self: center;
+    color: chartreuse;
+
+
+
+}
+.banner-write > :hover{
+
+    color: darkgreen;
+   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    font-weight: bold;
+    text-decoration: dotted;
+    text-shadow: 2px 5px 5px 2px burlywood;
+    font-size: 50px;
+
+}
+
+
+
+</style>
+
+
+
+</head>
+<body>
+
+    <!-- This is nav bar -->
+      <div id="navbar"></div>
+
+
+<!-- section main started-->
+
+<section class="banner-text">
+
+    <div class="banner-write">
+
+         <h1>Fresh From Nature to Your Home</h1>
+
+          <p>We provide organic vegetables, fruits, seeds, plants, and flowers with love and care.</p>
+
+
+    </div>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- This is Footer Stage 5 -->
+
+<div id="footer"></div>
+
+
+
+
+
+
+
+
+<script>
+
+    /* header  */
+
+
+    fetch('navbar.html')
+    .then(Response =>Response.text())
+    .then(data =>{
+        document.getElementById('navbar').innerHTML =data;
+    });
+
+    /*footer */
+
+        fetch('footer.html')
+        .then(res => res.text())
+        .then(data =>{
+
+            document.getElementById('footer').innerHTML =data;
+
+        })
+
+    </script>
+
+    
+</body>
+</html>

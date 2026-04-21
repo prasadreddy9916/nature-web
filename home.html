@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang='len'>
+
+<head>
+
+    <title>Home  Page</title>
+    <link rel ='icon' type='image/x-icon' href='images/fav.png'>
+
+    <meta charset ='UTF-8'>
+    <meta name ='viewport' content='width=device-width, initial-scale=1.0'>
+    <meta http-equiv='refresh' content='30'>
+
+    <link rel='stylesheet' href='home.css'>
+
+</head>
+<body>
+
+<div id='navbar'> </div>
+
+<!-- This is banner Image stage 1-->
+<div class="banner">
+
+    <div id="company">
+        <h1>Nature Company</h1>
+        <p>At Nature Company, we believe that  the most effective solutions are found in harmony with the  environment. As a dedicated leader in natural innovation, we provide high-quality, eco-friendly products and services designed to foster wellness, sustainability, and a healthier planet. Our mission is to bridge the gap between modern needs and natural remedies, offering safe alternatives that improve the quality of life without compromising the environment.</p>
+    </div>
+
+    <div id="image1">
+        
+        <img src="images/n1.png" alt="banner1"><br>
+        
+    </div>
+</div>
+
+<!--This is About the company stage 2 -->
+
+
+
+<div class="about">
+    <h2>About Us</h2>
+    <p>
+Nature Company is dedicated to providing fresh and natural products that promote a healthy lifestyle. 
+We offer a wide range of fruits, vegetables, plants, flowers, and high-quality seeds for everyday needs. 
+Our coconut-based products are carefully sourced to ensure purity and freshness. 
+We believe in sustainable farming and eco-friendly practices that protect the environment. 
+Our goal is to connect people with nature through safe, organic, and reliable products.
+</p>
+  <p>If Your Want more about me go to <a href="about.html">About us</a></p>
+</div>
+
+
+<!--This is service stage 3-->
+
+<div class ='service'>
+    <h2>Our Services</h2>
+    <p>We offer a variety of services to meet your natural needs.<br> They Are :</p>
+<ol class="lits-of-service" type='1'>
+    <li>Fruits</li>
+    <li>Vegetables</li>
+    <li>Flowers</li>
+    <li>Plants</li>
+    <li>Seeds</li>
+</ol>
+
+<div class="as-links">
+  
+    <p style="font-size: 20px;">If you want to know more about my services go to <a href="service.html">Services</a></p>
+</div>
+
+
+</div>
+
+
+<!-- This is Company Employees  Stage 4-->
+
+<div class="employee">
+
+<h2>Our Team</h2>
+<p>Our team is made up of dedicated professionals who are passionate about nature and committed to providing the best products and services to our customers. We work together to ensure that every aspect of our business reflects our values of sustainability, quality, and customer satisfaction. From sourcing the finest ingredients to delivering exceptional service, our team is here to support you on your journey towards a healthier lifestyle.</p>
+
+<h3>Employee Details</h3>
+
+
+<table>
+
+    <tr>
+        <th>Employee ID</th>
+        <th> Employee Name</th>
+        <th> Position</th>
+        <th>Department</th>
+        <th>Status</th>
+
+    </tr>
+    <tr>
+        <td>Emp1</td>
+        <td>Virat</td>
+        <td>Plants</td>
+        <td>Nature</td>
+        <td>Active</td>
+    </tr>
+    <tr>
+        <td>Emp2</td>
+        <td>Dhoni</td>
+        <td>Fruits</td>
+        <td>Nature</td>
+        <td>Active</td>
+    </tr>
+    <tr>
+        <td>Emp3</td>
+        <td>SKY</td>
+        <td>Vegetables</td>
+        <td>Nature</td>
+        <td>Active</td>
+    </tr>
+    <tr>
+        <td>Emp4</td>
+        <td>Bumra</td>
+        <td>Flowers</td>
+        <td>Nature</td>
+        <td>Active</td>
+
+
+    </tr>
+    <tr>
+        <td>Emp5</td>
+        <td>Rohit</td>
+        <td>Seeds</td>
+        <td>Nature</td>
+        <td>Active</td>
+
+    </tr>
+
+
+</table>
+</div>
+
+<!-- This is Footer Stage 5 -->
+
+<div id="footer"></div>
+
+
+
+
+
+
+
+
+<script>
+
+    /* header  */
+
+
+    fetch('navbar.html')
+    .then(Response =>Response.text())
+    .then(data =>{
+        document.getElementById('navbar').innerHTML =data;
+    });
+
+    /*footer */
+    fetch('footer.html')
+    .then(res=> res.text())
+    .then(data =>{
+
+        document.getElementById('footer').innerHTML=data;
+
+    })
+
+</script>
+
+
+
+
+</body>
+
+
+</html>

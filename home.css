@@ -1,0 +1,177 @@
+*{
+
+    box-sizing: border-box;
+    margin: 0;
+   
+    
+
+
+}
+body{
+
+     background-color: aliceblue;
+}
+
+.banner{
+
+   max-width: 100%;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+}
+
+#company{
+
+    width: 50%;
+}
+
+
+
+#company p{
+
+    color:black;
+    font-size:20px;
+    font-family:Verdana,Tahoma,sans-serif;
+    text-align:justify;
+    padding:20px;
+
+}
+
+#company h1{
+
+    color:brown;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: bold;
+    font-size: 36px;
+
+}
+
+#image1{
+width:50%;
+
+}
+
+/* this is About section */
+
+.about h2{
+
+    color:brown;
+    text-align:center;
+    font-size:3em;
+    font-weight:bold; 
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.about >p{
+
+    text-align: justify;
+   
+    margin:20px;
+    font-size: 20px;
+
+}
+
+.about p a:hover{
+
+    color:red;
+
+}
+
+
+/* this is service section */
+
+.service h2{
+ color:brown;
+    text-align:center;
+    font-size:3em;
+    font-weight:bold; 
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.service >p{
+
+    text-align: justify;
+   
+    margin:20px;
+    font-size: 2em;
+}
+
+
+
+.lits-of-service li{
+
+color:darkblue;
+margin-bottom:5px;
+font-size: 30px;
+
+}
+
+.service p a:hover{
+
+    color:green;
+    
+}
+
+/* This is Employee Section */
+
+
+.employee h2{
+
+    color:brown;
+    text-align:center;
+    font-size:3em;
+    font-weight:bold; 
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+  
+
+}
+
+.employee p{
+
+padding: 20px;
+text-align:center;
+font-size: 20px;
+
+
+
+}
+.employee p:hover{
+
+    background-image:linear-gradient(to bottom,blue,grey,green);
+    color:white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:25px;
+}
+
+.employee h3{
+
+    color:blue;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.employee table,tr,th,td{
+
+   border:2px solid black;
+   border-collapse:collapse;
+   width:50%;
+   margin-bottom: 20px;
+
+}
+
+.employee th {
+
+    border: 3px solid red;
+    background-color:antiquewhite;
+}
+
+.employee tr {
+
+text-align: center;
+
+}
+

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+</head>
+<style>
+
+.contact{
+
+    margin-top: 20px;
+    padding: 10px;
+
+}
+.contact h1{
+
+    color:brown;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+
+.form-group{
+
+    display: flex;
+    align-items: center;
+    margin: 20px 40px;
+    padding: 0px;
+}
+
+.form-group label {
+
+    width:30%;
+    color: blueviolet;
+    font-size: 20px;
+    font-weight: bold;
+    
+   
+}
+.form-group input{
+
+    width: 70%;
+    height:30px;
+    border-radius: 5px;
+    border-color: chartreuse;
+}
+
+.form-group button{
+
+    width: 7em;
+    padding: 10px;
+    background-color:gray;
+    color: white;
+    cursor:pointer;
+    border: 1px inset red;
+
+}
+
+
+#success_msg{
+
+   display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      justify-content: center;
+      align-items: center;
+      background: #28a745;
+      transform: translate(-50%, -50%);
+      color: white;
+      padding: 25px 40px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      font-size: 18px;
+      z-index: 1000;
+      text-align: center;
+}
+
+#select-item{
+
+    min-width: 70%;
+    height: 35px;
+  
+    border: 2px solid  chartreuse;
+    border-radius:5px;
+}
+
+</style>
+<body>
+
+    <!-- This is header page  -->
+    <div id="navbar"></div>
+
+<section class="contact">
+    
+
+    <h1>Contact Page</h1>
+
+    <form id="form_submit"  target="_self" autocomplete="on" > 
+
+       <div class="form-group">
+        <label for="name">Full Name : </label>
+        <input type="text" id ="name" name="name" required><br>
+        </div>
+
+        <div class="form-group">
+        <label for="email"> Email : </label>
+        <input type="email" id ="email" name="email" required> <br>
+        </div>
+
+        <div class="form-group">
+        <label for="phone"> Phone Number: </label>
+        <input type="tel" id="phone" name="phone" placeholder="9999999999" pattern="^[0-6]{1}\d{9}" required><br>
+        </div>
+
+       
+
+        <div class="form-group">
+
+            <label for="select-item">Item</label>
+            <select name="select-item" id="select-item"  required>
+
+                <option value="Apple">Apple</option>
+                <option value="Bananna">Bananna</option>
+                <option value="Rose">Rose</option>
+                <option value="Jasmine">Jasmine</option>
+                <option value="Pumkin seeds">umkin Seeds</option>
+                <option value="Money Plant">Money Plant</option>
+                <option value="Snake Plant">Snake Plant</option>
+                <option value="Carrot">Carrot</option>
+                <option value="Brinjal">Brinjal</option>
+                <option value="Onion">Onion</option>
+                <option value="Tamota seeds"></option>
+
+
+
+            </select>
+       
+        </div>
+
+         <div class="form-group">
+        <label for="pincode">PinCode : </label>
+        <input type="text" id="pincode" name="pincode"><br>
+        </div>
+
+        
+
+        <div class="form-group">
+        <label for="location"> Location : </label>
+        <input type="text" id="location" name="location"><br>
+        </div>
+
+        <div class="form-group">
+       <label for="address">Address: </label>
+       <input type="text" id="address" name="address">
+        </div>
+
+
+        <div class="form-group">
+        <label for="textarea">Text Area : </label>
+       <textarea name="textarea" id="textarea" cols="30" rows="5"></textarea>
+        </div>
+
+        
+        
+
+        <div class="form-group">
+         <label></label>
+        <button type="submit" id="submit-form">Submit</button>
+        </div>
+
+
+
+    </form>
+
+    
+    
+
+
+
+
+</section>
+
+
+    <div id="success_msg">
+
+        <h1>Successfully Submitted</h1>
+
+    </div>
+
+
+
+
+
+
+
+<!-- This is Footer Stage 5 -->
+
+<div id="footer"></div>
+
+
+
+
+
+
+
+
+<script>
+
+    /* header  */
+
+
+    fetch('navbar.html')
+    .then(Response =>Response.text())
+    .then(data =>{
+        document.getElementById('navbar').innerHTML =data;
+    });
+
+    /*footer */
+        fetch('footer.html')
+        .then(res => res.text())
+        .then(data =>{
+
+            document.getElementById('footer').innerHTML =data;
+
+        });
+
+        /* submit */
+
+        const form = document.getElementById('form_submit');
+        const popup = document.getElementById('success_msg') ;
+
+       
+
+       form.addEventListener('submit',function(e){
+
+        e.preventDefault(); //stop page reload
+
+
+        form.reset();
+
+        popup.style.display ='block';
+
+        setTimeout(()=>{
+
+            popup.style.display='none';
+
+        },3000);
+
+
+       });
+
+
+     
+
+
+    </script>
+
+    
+</body>
+</html>

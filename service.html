@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Page</title>
+
+      <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fff0;
+    }
+
+    .services-page {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://source.unsplash.com/1600x900/?farm,agriculture');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .services-page h1 {
+      font-size: 48px;
+      margin: 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin: 60px 0 40px;
+      color: #2e8b57;
+    }
+
+    /* Main Flex Container */
+    .services-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Category Card */
+    .category-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      flex: 1;
+      min-width: 280px;
+      max-width: 350px;
+    }
+
+    .category-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .category-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .category-info {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .category-info h3 {
+      color: #2e8b57;
+      margin: 0 0 15px;
+      font-size: 24px;
+    }
+
+    /* Items using Flex */
+    .items {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .item {
+      text-align: center;
+      flex: 1;
+      min-width: 80px;
+    }
+
+    .item img {
+      width: 100%;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .item p {
+      margin: 8px 0 0;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .marquee {
+
+      font-size: 30px;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      
+      color: aquamarine;
+
+    }
+
+    
+
+
+   
+  </style>
+
+</head>
+<body>
+      <div id="navbar"></div>
+
+
+<!-- This is services -->
+
+
+
+
+  
+  <div class="services-page">
+    <h1>Our Premium Services</h1>
+   <marquee behavior="scroll" direction="right" scrollamount="10" scrolldelay="1" class="marquee">  Fresh • Quality • Trusted </marquee>
+  </div>
+
+  <h2 class="section-title">What We Offer</h2>
+
+ 
+  <div class="services-container">
+
+    <!-- Fruits -->
+    <div class="category-card">
+      
+      <div class="category-info">
+        <h3>🍎 Fruits</h3>
+        <div class="items">
+          <div class="item">
+            <img src="images/apple.png" alt="Apple">
+            <p>Apple</p>
+          </div>
+          <div class="item">
+            <img src="images/bananna.png" alt="Banana">
+            <p>Banana</p>
+          </div>
+          <div class="item">
+            <img src="images/mango.png" alt="Mango">
+            <p>Mango</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vegetables -->
+    <div class="category-card">
+     
+      <div class="category-info">
+        <h3>🥕 Vegetables</h3>
+        <div class="items">
+          <div class="item">
+            <img src="images/tamato.png" alt="Tomato">
+            <p>Tomato</p>
+          </div>
+          <div class="item">
+            <img src="images/carrot.png" alt="Carrot">
+            <p>Carrot</p>
+          </div>
+          <div class="item">
+            <img src="images/onion.png" alt="Broccoli">
+            <p>Onion</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Flowers -->
+    <div class="category-card">
+     
+      <div class="category-info">
+        <h3>🌸 Flowers</h3>
+        <div class="items">
+          <div class="item">
+            <img src="images/rose.png" alt="Rose">
+            <p>Rose</p>
+          </div>
+          <div class="item">
+            <img src="images/jasmine.png" alt="Jasmine">
+            <p>Jasmine</p>
+          </div>
+          <div class="item">
+            <img src="images/marigold.png" alt="Marigold">
+            <p>Marigold</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plants -->
+    <div class="category-card">
+     
+      <div class="category-info">
+        <h3>🌱 Plants</h3>
+        <div class="items">
+          <div class="item">
+            <img src="images/moneyplant.png" alt="Money Plant">
+            <p>Money Plant</p>
+          </div>
+          <div class="item">
+            <img src="images/snakeplant.png" alt="Snake Plant">
+            <p>Snake Plant</p>
+          </div>
+          <div class="item">
+            <img src="images/peacelilly.png" alt="Peace Lily">
+            <p>Peace Lily</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seeds -->
+    <div class="category-card">
+     
+      <div class="category-info">
+        <h3>🌾 Seeds</h3>
+        <div class="items">
+          <div class="item">
+            <img src="images/sunflowerseeds.png" alt="Sunflower">
+            <p>Sunflower</p>
+          </div>
+          <div class="item">
+            <img src="images/tamatoseeds.png" alt="Tomato Seeds">
+            <p>Tomato Seeds</p>
+          </div>
+          <div class="item">
+        <img src="images/pumkinseeds.png" alt="Pumpkin Seeds">
+        <p>Pumpkin Seeds</p>
+         </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <br><br><br>
+
+  <!-- Your Footer -->
+  <!-- <div id="footer"></div> -->
+
+
+
+
+
+
+<!-- This is Footer Stage 5 -->
+
+<div id="footer"></div>
+
+
+
+
+
+<script>
+
+    /* header  */
+
+
+
+    fetch('navbar.html')
+    .then(Response =>Response.text())
+    .then(data =>{
+        document.getElementById('navbar').innerHTML =data;
+    });
+
+    /*footer */
+
+        fetch('footer.html')          
+        .then(res => res.text())       
+        .then(data =>{
+
+            document.getElementById('footer').innerHTML =data;
+
+        })
+
+    </script>
+
+    
+</body>
+</html>
